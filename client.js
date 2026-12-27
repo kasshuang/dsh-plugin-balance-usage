@@ -1324,7 +1324,7 @@ window.__ModuleLoader__.load({
      * ---------------------------------------------------------------- */
 
     return {
-      inject: ['slots', 'locale', 'remote', 'remote.account'],
+      inject: ['slots', 'locale', 'remote', 'remote:account'],
 
       apply(ctx) {
         clientCtx = ctx

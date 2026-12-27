@@ -1,5 +1,11 @@
 # 更新日志
 
+## 1.0.2 — 2026-12-28
+
+- 适配 DSH 0.4.x：客户端把账户远程服务声明为 `remote:account`，修复在 DSH 0.4.0-rc.1 上侧栏账号会话无法注入的问题。
+- `engines.dsh` 与 `dsh.compatibility.dsh` 增加 `>=0.4.0-rc.1 <0.5.0-0` 支持范围。
+- 更新 `market/index.json` 与 `market/awesome-dsh-plugin-entry.yml` 到 1.0.2，并补齐 dsh-plugin-profile-sync 已发布版本记录。
+
 ## 1.0.1
 
 - 「主线」与折叠分组从浏览器 localStorage 迁到 `~/.dsh/plugin-settings/balance-usage.json`（Host 侧读写），配合 `dsh-plugin-profile-sync` 可在换机后沿用同一套设置；localStorage 保留为离线兜底。

@@ -78,6 +78,16 @@
       },
       "versions": [
         {
+          "version": "1.0.2",
+          "publishTimestamp": 1798394882,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0 || >=0.2.3-rc.1 <0.3.0-0 || >=0.2.4-rc.1 <0.3.0-0 || >=0.4.0-rc.1 <0.5.0-0"
+          }
+        },
+        {
           "version": "1.0.1",
           "publishTimestamp": 1795149076,
           "source": {
@@ -126,10 +136,41 @@
           "插件清单"
         ],
         "labels": [
-          "sync"
+          "sync",
+          "local-first"
         ]
       },
       "versions": [
+        {
+          "version": "0.2.4",
+          "publishTimestamp": 1798394882,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0 || >=0.2.3-rc.1 <0.3.0-0 || >=0.2.4-rc.1 <0.3.0-0 || >=0.4.0-rc.1 <0.5.0-0"
+          }
+        },
+        {
+          "version": "0.2.3",
+          "publishTimestamp": 1795768677,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0 || >=0.2.3-rc.1 <0.3.0-0 || >=0.2.4-rc.1 <0.3.0-0"
+          }
+        },
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1795416031,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0 || >=0.2.3-rc.1 <0.3.0-0 || >=0.2.4-rc.1 <0.3.0-0"
+          }
+        },
         {
           "version": "0.1.0",
           "publishTimestamp": 1795149600,
