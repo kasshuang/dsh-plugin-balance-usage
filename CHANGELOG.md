@@ -1,5 +1,10 @@
 # 更新日志
 
+## 1.0.3 — 2026-12-28
+
+- 修复 DSH 0.4 插件详情页提示“插件声明的详细介绍文件无效”的问题：`locale/en.json` 与 `locale/zh.json` 的 `meta.detail` 改为包内 Markdown 路径 `docs/DETAIL.en.md` / `docs/DETAIL.zh.md`，并将原介绍正文迁移到对应语言文件。
+- `docs/DETAIL.md` 仍保留为详细设计与取舍说明。
+
 ## 1.0.2 — 2026-12-28
 
 - 适配 DSH 0.4.x：客户端把账户远程服务声明为 `remote:account`，修复在 DSH 0.4.0-rc.1 上侧栏账号会话无法注入的问题。
